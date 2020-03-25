@@ -19,6 +19,6 @@ _Add details here to external links including a list of commands to achieve this
 
 
 # Logging Work
-Work can be logged in GitHub by adding a comment to the Issue being worked with suffix text in the format:
-  _ #lw=1hr
+Work can be logged in GitHub by adding a comment to the Issue being worked with text (ideally at the end of the comment) with the prefix _#lw=_ and then the value of hours.  An example comment is below:
+  * _Added VBA code to control auto-archiving and folder management. #lw=1hr_
 A separate application can then be used to access the GitHub API to scrape logged work.  Ideally GitHub Projects is also used to group Issues to add more structure to logged work.
