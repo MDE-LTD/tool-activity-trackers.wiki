@@ -14,6 +14,6 @@ Typically the Visual Basic Editor does not come with colour scheme options, alth
 4. Press the button "Apply theme to VBE.DLL"
 5. Locate the VBE.DLL file
 
-Sometimes it is best to run a search for the VBE7.DLL file in the _C:\Program Files (x86)_ folder as it can be hard to find.  An example location for Office365 is:
+A backup of the original DLL file is made by default in case anything goes wrong.  Sometimes it is best to run a search for the VBE7.DLL file in the _C:\Program Files (x86)_ folder as it can be hard to find.  An example location for Office365 is:
 
 > C:\Program Files (x86)\Microsoft Office\root\vfs\ProgramFilesCommonX86\Microsoft Shared\VBA\VBA7.1
