@@ -33,3 +33,5 @@ Now in Registry Editor you should see the following strings under the key "Commo
 * CodeBackColors = 2 7 1 13 15 2 2 2 11 9 0 0 0 0 0 0
 * CodeForeColors = 13 5 12 1 6 15 8 5 1 1 0 0 0 0 0 0
 * FontFace = Consolas
+
+The settings above work well for the theme "VS2012 Dark"
