@@ -1,6 +1,6 @@
   * [Home](https://github.com/MDE-LTD/tool-activity-trackers/wiki)
   * [PostgreSQL](https://github.com/MDE-LTD/tool-activity-trackers/wiki/PostgreSQL)
-  * [Continuous Integration](https://github.com/MDE-LTD/tool-activity-trackers/wiki/Continuous-Integration)
+  * [CI](https://github.com/MDE-LTD/tool-activity-trackers/wiki/Continuous-Integration)
     * [Travis CI](https://github.com/MDE-LTD/tool-activity-trackers/wiki/Continuous-Integration#travis-ci)
       * [Setup](https://github.com/MDE-LTD/tool-activity-trackers/wiki/Continuous-Integration#initial-setup)
       * [Build Status](https://github.com/MDE-LTD/tool-activity-trackers/wiki/Continuous-Integration#build-status)
